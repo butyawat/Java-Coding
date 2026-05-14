@@ -28,7 +28,7 @@ public class uperBoundOfx {
         }
         else lo = mid+1;
      }
-     System.out.println("Lower bound is: "+ ub);;
+     System.out.println("upper bound is: "+ ub);;
 
      
     }
